@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shreya Ambadas Chhindam | Portfolio</title>
+<style>
+:root{--cream:#f7f1e8;--paper:#fffdf9;--brown:#5b4032;--deep:#38271f;--tan:#c7a98b;--muted:#806b5d;--line:#e8ddd0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--deep);font-family:Georgia,'Times New Roman',serif}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,253,249,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:15px 7%;gap:20px}
+.logo{font-size:20px;font-weight:bold;letter-spacing:1px;color:var(--brown)}nav .links{display:flex;gap:20px;flex-wrap:wrap}nav a{font:13px Arial,sans-serif;text-decoration:none;color:var(--muted)}nav a:hover{color:var(--deep)}
+.hero{min-height:78vh;padding:70px 9%;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px;background:linear-gradient(120deg,#f7f1e8 0%,#eee1d2 100%)}
+.eyebrow{font:12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#98765e}.hero h1{font-size:clamp(46px,7vw,86px);line-height:.98;margin:18px 0;color:var(--deep);font-weight:normal}.hero h1 em{color:#9a7358}.hero p{font:16px/1.8 Arial,sans-serif;color:var(--muted);max-width:540px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:1px solid var(--brown);padding:13px 20px;border-radius:2px;background:var(--brown);color:white;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:1px;cursor:pointer}.btn.secondary{background:transparent;color:var(--brown)}
+.photo-wrap{justify-self:center;width:min(340px,80%);aspect-ratio:4/5;background:#e4d2bf;border:12px solid rgba(255,253,249,.75);box-shadow:20px 20px 0 #d2b99f;position:relative;overflow:hidden}.photo-wrap img{width:100%;height:100%;object-fit:cover;display:block}.photo-placeholder{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;color:#896d57;font:14px/1.6 Arial,sans-serif}
+section{padding:78px 9%;scroll-margin-top:70px}.section-head{margin-bottom:30px}.section-head small{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#a17d62}.section-head h2{font-size:42px;font-weight:normal;margin:10px 0;color:var(--brown)}.section-head p{font:14px/1.7 Arial,sans-serif;color:var(--muted);max-width:650px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}.about-copy{font:16px/1.9 Arial,sans-serif;color:var(--muted)}.note{background:var(--paper);padding:26px;border-left:3px solid var(--tan);font:15px/1.8 Arial,sans-serif;color:var(--brown)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:var(--paper);padding:25px;border:1px solid var(--line);min-height:135px}.card h3{font-size:21px;font-weight:normal;margin:0 0 10px;color:var(--brown)}.card p{font:14px/1.7 Arial,sans-serif;color:var(--muted);margin:0}.tag{display:inline-block;margin-top:14px;font:10px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#98765e}
+.skills{display:flex;gap:10px;flex-wrap:wrap}.skill{background:#eadccd;color:#634a39;padding:12px 17px;border-radius:30px;font:13px Arial,sans-serif}
+.contact{background:var(--brown);color:#fff8f0}.contact .section-head h2,.contact .section-head small{color:#fff0df}.contact .section-head p{color:#e3d1c1}.contact-list{display:flex;gap:30px;flex-wrap:wrap;font:14px Arial,sans-serif}.contact-list a{color:#fff8f0}
+footer{text-align:center;padding:22px;color:#927c6c;font:11px Arial,sans-serif;letter-spacing:1px}
+.toolbar{position:fixed;right:18px;bottom:18px;z-index:10;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.toolbar button{border:0;background:var(--deep);color:white;padding:12px 15px;border-radius:30px;font:12px Arial,sans-serif;box-shadow:0 5px 18px #38271f33;cursor:pointer}.toolbar button.alt{background:#a27e61}
+.editing [contenteditable="true"]{outline:1px dashed #b18d70;outline-offset:4px;min-width:10px}.hidden{display:none!important}
+@media(max-width:760px){nav{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;padding-top:55px;text-align:center}.hero p{margin:auto}.actions{justify-content:center}.photo-wrap{width:230px}.about-grid,.cards{grid-template-columns:1fr}section{padding:60px 7%}.section-head h2{font-size:35px}}
+</style>
+</head>
+<body>
+<nav><div class="logo">SC.</div><div class="links">
+<a href="#about">ABOUT</a><a href="#education">EDUCATION</a><a href="#skills">SKILLS</a><a href="#projects">PROJECTS</a><a href="#activities">ACTIVITIES</a><a href="#contact">CONTACT</a>
+</div></nav>
+<header class="hero">
+<div>
+<div class="eyebrow" contenteditable="true">Student • Creative Thinker • Aspiring Developer</div>
+<h1 contenteditable="true">Hello, I'm<br><em>Shreya.</em></h1>
+<p contenteditable="true">A Computer Science student who enjoys learning, creating, exploring new ideas and turning them into meaningful experiences.</p>
+<div class="actions"><a class="btn" href="#about">EXPLORE MY PORTFOLIO</a><a class="btn secondary" href="#contact">GET IN TOUCH</a></div>
+</div>
+<div class="photo-wrap">
+<img id="profilePhoto" class="hidden" alt="Shreya's profile photo">
+<div id="photoPlaceholder" class="photo-placeholder">YOUR PHOTO GOES HERE<br><br>Choose “Add photo” below while editing.</div>
+</div>
+</header>
+<main>
+<section id="about">
+<div class="section-head"><small>01 / A LITTLE ABOUT ME</small><h2>About Me</h2></div>
+<div class="about-grid"><div class="about-copy" contenteditable="true">I am Shreya Ambadas Chhindam, a Computer Science student at Zeal College of Engineering and Research, Pune. I am curious about technology, design and creative expression. I enjoy working with people, learning through practical projects and taking part in activities that help me grow both personally and professionally.</div><div class="note" contenteditable="true">“I believe in learning by doing, staying curious, and bringing creativity into everything I create.”</div></div>
+</section>
+<section id="education" style="background:#f0e6da">
+<div class="section-head"><small>02 / MY LEARNING JOURNEY</small><h2>Education</h2></div>
+<div class="cards"><article class="card"><h3 contenteditable="true">B.Tech – Computer Science</h3><p contenteditable="true">Zeal College of Engineering and Research, Pune<br>Currently pursuing Second Year (SY)</p><span class="tag">UNDERGRADUATE</span></article><article class="card"><h3 contenteditable="true">Academic Interests</h3><p contenteditable="true">Programming, web development, databases, software design and emerging technologies.</p><span class="tag">CONTINUOUS LEARNING</span></article></div>
+</section>
+<section id="skills">
+<div class="section-head"><small>03 / WHAT I WORK WITH</small><h2>Skills</h2><p contenteditable="true">A growing set of technical and personal skills that I continue to develop through coursework and hands-on practice.</p></div>
+<div class="skills" contenteditable="true"><span class="skill">C / C++</span><span class="skill">Java</span><span class="skill">Python Basics</span><span class="skill">HTML & CSS</span><span class="skill">SQL Basics</span><span class="skill">Problem Solving</span><span class="skill">Teamwork</span><span class="skill">Communication</span><span class="skill">Creativity</span></div>
+</section>
+<section id="projects" style="background:#f0e6da">
+<div class="section-head"><small>04 / THINGS I'M BUILDING</small><h2>Projects</h2></div>
+<div class="cards">
+<article class="card"><h3 contenteditable="true">Career Orientation for Rural Youth</h3><p contenteditable="true">An academic project concept focused on helping rural students explore career paths, understand opportunities and access useful guidance.</p><span class="tag">CAREER GUIDANCE</span></article>
+<article class="card"><h3 contenteditable="true">CareerBoost AI – Student Placement Portal</h3><p contenteditable="true">A student-focused placement portal concept with resume analysis, placement readiness tracking and interview preparation features.</p><span class="tag">WEB / AI CONCEPT</span></article>
+<article class="card"><h3 contenteditable="true">Academic Programming Work</h3><p contenteditable="true">Practice programs and coursework using C++, Java and Python to strengthen programming logic and problem-solving.</p><span class="tag">PROGRAMMING</span></article>
+<article class="card"><h3 contenteditable="true">Personal Portfolio Website</h3><p contenteditable="true">A responsive personal website to present my background, skills, projects and creative interests.</p><span class="tag">HTML • CSS • JAVASCRIPT</span></article>
+</div>
+</section>
+<section id="activities">
+<div class="section-head"><small>05 / BEYOND THE CLASSROOM</small><h2>Achievements & Activities</h2><p contenteditable="true">Experiences and interests that reflect my creativity, collaboration and willingness to take initiative.</p></div>
+<div class="cards">
+<article class="card"><h3 contenteditable="true">College Event Management</h3><p contenteditable="true">Contributed to college event activities and team coordination, including hospitality, decoration and stage-management responsibilities.</p></article>
+<article class="card"><h3 contenteditable="true">Fashion & Modeling</h3><p contenteditable="true">Participated in fashion-show and modeling-related activities, building confidence, stage presence and expressive skills.</p></article>
+<article class="card"><h3 contenteditable="true">Cultural Activities</h3><p contenteditable="true">Interested in dance, cultural events and creative performances that celebrate expression and teamwork.</p></article>
+<article class="card"><h3 contenteditable="true">Content Creation</h3><p contenteditable="true">Create and explore fashion, aesthetic and lifestyle content for social media.</p></article>
+</div>
+</section>
+<section id="contact" class="contact">
+<div class="section-head"><small>06 / LET'S CONNECT</small><h2>Contact</h2><p contenteditable="true">I'm open to learning opportunities, collaborations and meaningful conversations. Feel free to reach out.</p></div>
+<div class="contact-list"><span>Email: <a href="mailto:your.email@example.com" contenteditable="true">your.email@example.com</a></span><span>Location: <span contenteditable="true">Pune, Maharashtra, India</span></span><span>LinkedIn: <a href="#" contenteditable="true">Add your LinkedIn profile</a></span></div>
+</section>
+</main>
+<footer>© 2026 SHREYA AMBADAS CHHINDAM · MADE WITH CURIOSITY</footer>
+<div class="toolbar">
+<button id="editBtn" onclick="toggleEdit()">✎ Edit portfolio</button>
+<button id="photoBtn" class="alt hidden" onclick="document.getElementById('photoInput').click()">＋ Add photo</button>
+<button id="saveBtn" class="hidden" onclick="savePortfolio()">Save changes</button>
+<button id="doneBtn" class="hidden" onclick="toggleEdit()">Finish editing</button>
+<input id="photoInput" type="file" accept="image/*" class="hidden">
+</div>
+<script>
+const body=document.body;
+function toggleEdit(){const editing=body.classList.toggle('editing');document.querySelectorAll('[contenteditable]').forEach(el=>el.contentEditable=editing?'true':'false');document.getElementById('editBtn').classList.toggle('hidden',editing);['photoBtn','saveBtn','doneBtn'].forEach(id=>document.getElementById(id).classList.toggle('hidden',!editing));}
+function savePortfolio(){localStorage.setItem('shreyaPortfolioHTML',document.querySelector('main').innerHTML);localStorage.setItem('shreyaPortfolioHero',document.querySelector('.hero').innerHTML);alert('Your changes are saved in this browser.');}
+function loadPortfolio(){const m=localStorage.getItem('shreyaPortfolioHTML'),h=localStorage.getItem('shreyaPortfolioHero');if(m)document.querySelector('main').innerHTML=m;if(h)document.querySelector('.hero').innerHTML=h;}
+document.getElementById('photoInput').addEventListener('change',e=>{const file=e.target.files[0];if(!file)return;const reader=new FileReader();reader.onload=()=>{const img=document.getElementById('profilePhoto');img.src=reader.result;img.classList.remove('hidden');document.getElementById('photoPlaceholder').classList.add('hidden');localStorage.setItem('shreyaPortfolioPhoto',reader.result);};reader.readAsDataURL(file);});
+window.addEventListener('DOMContentLoaded',()=>{loadPortfolio();const photo=localStorage.getItem('shreyaPortfolioPhoto');if(photo){const img=document.getElementById('profilePhoto');img.src=photo;img.classList.remove('hidden');document.getElementById('photoPlaceholder').classList.add('hidden');}});
+</script>
+</body></html>
